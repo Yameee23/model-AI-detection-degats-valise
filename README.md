@@ -7,10 +7,10 @@ Voici mon projet : c'est un modèle qui détecte automatiquement les dégâts (d
 L'idée c'est de comparer une valise avant et après un vol pour repérer et localiser précisément les dommages, un peu comme le ferait un système d'assurance ou de contrôle bagages.
 
 ## Dataset
-
-- Source : [Bag Damage Detection Dataset](https://data.mendeley.com/datasets/9k3bf6ksnd/1) (Mendeley Data / Roboflow)
-- ~816 images (715 train / 68 valid / 33 test)
-- 1 classe : `Damage-bag`
+- **Source** : [Bag Damage Detection Dataset](https://data.mendeley.com/datasets/9k3bf6ksnd/1) (de Mendeley Data)
+- **Auteurs** : Suraj Sawant, Kalyani Vidhate, Sohan Chavan, Bhaveshkumar Vagadiya, Debayan Talapatra
+- **Licence** : CC BY 4.0
+- **Version utilisée** : export Roboflow (projet `damage-1ijzn`, v8), 816 images annotées (715 train / 68 valid / 33 test), 1 classe : `Damage-bag`
 
 ## Modèle
 
