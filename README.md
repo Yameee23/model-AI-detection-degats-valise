@@ -9,7 +9,7 @@ L'idée c'est de comparer une valise avant et après un vol pour repérer et loc
 ## Dataset
 
 - Source : [Bag Damage Detection Dataset](https://data.mendeley.com/datasets/9k3bf6ksnd/1) (Mendeley Data / Roboflow)
-- ~830 images annotées (train / valid / test)
+- ~700 images annotées (train / valid / test)
 - 1 classe : `Damage-bag`
 
 ## Modèle
